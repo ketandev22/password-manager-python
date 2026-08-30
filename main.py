@@ -1,10 +1,5 @@
 from cryptography.fernet import Fernet
 
-class PasswordManager:
-    def __init__(self):
-        self.password_dict={}
-        self.key=None
-        self.password_file=None
 
 class PasswordManager:
     def __init__(self):
